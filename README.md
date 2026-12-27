@@ -22,4 +22,4 @@ Customer churn prediction using Machine Learning and Streamlit.
 ---
 
 **Internship:** DATHEON  
-**Domain:** Machine Learning
+**Domain:** Machine Learning And Data Science
